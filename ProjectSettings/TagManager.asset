@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - BoundsConfiner
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground Bottom
+    uniqueID: 3813340385
+    locked: 0
+  - name: Ground Middle
+    uniqueID: 1528715477
+    locked: 0
+  - name: Ground Top
+    uniqueID: 1169378113
+    locked: 0
+  - name: Stuff 1
+    uniqueID: 2242663935
+    locked: 0
+  - name: Stuff 2
+    uniqueID: 907416381
+    locked: 0
+  - name: Dig
+    uniqueID: 1503701713
+    locked: 0
+  - name: Water
+    uniqueID: 451434169
+    locked: 0
+  - name: Instance
+    uniqueID: 1743646581
+    locked: 0
+  - name: Frount 1
+    uniqueID: 2610831535
+    locked: 0
+  - name: Frount 2
+    uniqueID: 502938231
+    locked: 0
+  - name: Collision
+    uniqueID: 4294315871
+    locked: 0
