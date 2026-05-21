@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Editor/UIBuider/ItemEditor.uss?fileID=7433441132597879392&amp;guid=3cc12a2bfd33e4963b3a93b09f68ed3f&amp;type=3#ItemEditor" />
+    <ui:VisualElement name="Comtainer" style="flex-grow: 1; flex-direction: row;">
+        <ui:VisualElement name="ItemList" focusable="false" style="flex-grow: 1; width: 30%; flex-direction: column; height: 100%;">
+            <ui:VisualElement style="flex-grow: 0; flex-direction: row; height: 30px; width: 100%; align-items: flex-start; justify-content: space-between;">
+                <ui:Label tabindex="-1" text="ItemList" parse-escape-sequences="true" display-tooltip-when-elided="true" style="width: 30%; height: auto;" />
+                <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" />
+            </ui:VisualElement>
+            <ui:ScrollView focusable="false" style="height: auto; flex-grow: 1;" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1; width: 70%;">
+            <ui:ScrollView name="ScrollView" style="flex-grow: 1;">
+                <ui:VisualElement style="flex-grow: 0; flex-direction: row; height: 30px; width: 100%; align-items: flex-start; justify-content: space-between;">
+                    <ui:Label tabindex="-1" text="ItemList" parse-escape-sequences="true" display-tooltip-when-elided="true" style="width: 30%; height: auto;" />
+                    <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" />
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
