@@ -3,8 +3,7 @@ guid: 38facfe9f43644a93b9801abd424873f
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences:
-  - m_VisualTreeAsset: {fileID: 9197481963319205126, guid: 0671876c06be844f58097d1005b91d2c, type: 3}
+  defaultReferences: []
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 
